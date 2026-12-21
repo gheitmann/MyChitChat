@@ -1,0 +1,532 @@
+{
+  "name": "MyChitChat",
+  "id": "c3b83028-a08b-464c-8e0f-119c72291b78",
+  "version": [
+    1,
+    0,
+    0,
+    999
+  ],
+  "author": "Anthrax / nubuntu; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/MyChitChat",
+  "forum_page": "https://forum.team-mediaportal.com/threads/upcoming-mychitchat-jabber-im-plugin-muc-irc-aim-gg-gtalk-icq-msn-qq-sms-email-83953/",
+  "description": "MyChitChat XMPP/Jabber IM client for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat/bin/Release/MyChitChat.dll",
+      "dest": "%Plugins%\\Windows\\MyChitChat.dll",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat/bin/Release/nJim.dll",
+      "dest": "%Plugins%\\Windows\\nJim.dll",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat/bin/Release/agsXMPP.dll",
+      "dest": "%Plugins%\\Windows\\agsXMPP.dll",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat/bin/Release/nJim.dll.config",
+      "dest": "%Plugins%\\Windows\\nJim.dll.config",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat/Language/MyChitChat/de.xml",
+      "dest": "%Language%\\MyChitChat\\de.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\MyChitChat_Chat.xml",
+      "dest": "%Skin%\\DefaultWide\\MyChitChat_Chat.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\MyChitChat_Main.xml",
+      "dest": "%Skin%\\DefaultWide\\MyChitChat_Main.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\properties.xml",
+      "dest": "%Skin%\\DefaultWide\\properties.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\hover_MyChitChat.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\hover_MyChitChat.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\coding.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\coding.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\cooking.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\cooking.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\default_activity.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\default_activity.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\gaming.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\gaming.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\going_out.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\going_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\having_appointment.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\having_appointment.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\in_a_meeting.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\in_a_meeting.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\in_real_life.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\in_real_life.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\on_vacation.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\on_vacation.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\reading.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\reading.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\sleeping.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\sleeping.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\socializing.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\socializing.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\studying.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\studying.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\traveling.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\traveling.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\watching_a_movie.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\watching_a_movie.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\watching_tv.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\watching_tv.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\working.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\working.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\working_out.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\working_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\activity\\writing.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\activity\\writing.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\mood\\default_mood.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\mood\\default_mood.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\mood\\happy.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\mood\\happy.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\contacts.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\contacts.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\hover_3Monkeys.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\hover_3Monkeys.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_default.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_default.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_error.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_error.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_read.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_read.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_replied.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_replied.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_unread.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_in_unread.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_new_focused.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_new_focused.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_new_unfocussed.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_new_unfocussed.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_out.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_message_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_presence.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\icon_presence.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\inbox_full.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\inbox_full.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\plugin_logo.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\plugin_logo.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\plugin\\read_message.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\plugin\\read_message.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\Away.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\Away.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\default_status.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\default_status.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\DoNotDisturb.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\DoNotDisturb.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\ExtendedAway.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\ExtendedAway.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\Invisible.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\Invisible.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\Normal.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\Normal.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\ReadyToChat.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\ReadyToChat.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\status\\Unavailable.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\status\\Unavailable.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\MyChitChat\\Skin\\DefaultWide\\Media\\MyChitChat\\tune\\default_tune.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\MyChitChat\\tune\\default_tune.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\MyChitChat_Chat.xml",
+      "dest": "%Skin%\\Titan\\MyChitChat_Chat.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\MyChitChat_Main.xml",
+      "dest": "%Skin%\\Titan\\MyChitChat_Main.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\properties.xml",
+      "dest": "%Skin%\\Titan\\properties.xml",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\hover_MyChitChat.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_MyChitChat.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\coding.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\coding.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\cooking.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\cooking.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\default_activity.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\default_activity.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\gaming.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\gaming.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\going_out.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\going_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\having_appointment.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\having_appointment.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\in_a_meeting.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\in_a_meeting.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\in_real_life.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\in_real_life.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\on_vacation.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\on_vacation.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\reading.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\reading.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\sleeping.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\sleeping.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\socializing.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\socializing.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\studying.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\studying.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\traveling.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\traveling.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\watching_a_movie.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\watching_a_movie.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\watching_tv.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\watching_tv.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\working.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\working.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\working_out.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\working_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\activity\\writing.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\activity\\writing.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\mood\\default_mood.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\mood\\default_mood.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\mood\\happy.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\mood\\happy.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\contacts.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\contacts.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\hover_3Monkeys.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\hover_3Monkeys.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_default.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_default.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_error.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_error.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_read.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_read.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_replied.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_replied.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_unread.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_in_unread.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_new_focused.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_new_focused.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_new_unfocussed.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_new_unfocussed.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_message_out.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_message_out.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\icon_presence.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\icon_presence.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\inbox_full.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\inbox_full.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\plugin_logo.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\plugin_logo.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\plugin\\read_message.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\plugin\\read_message.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\Away.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\Away.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\default_status.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\default_status.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\DoNotDisturb.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\DoNotDisturb.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\ExtendedAway.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\ExtendedAway.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\Invisible.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\Invisible.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\Normal.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\Normal.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\ReadyToChat.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\ReadyToChat.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\status\\Unavailable.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\status\\Unavailable.png",
+      "overwrite": true
+    },
+    {
+      "local": "C:\\OpenCode\\MyChitChat\\skin\\Titan\\Media\\MyChitChat\\tune\\default_tune.png",
+      "dest": "%Skin%\\Titan\\Media\\MyChitChat\\tune\\default_tune.png",
+      "overwrite": true
+    }
+  ]
+}

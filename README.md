@@ -1,5 +1,13 @@
 # MyChitChat 1.0.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/nubuntu/mychitchat
+- Original author(s): Anthrax
+- Licence: GNU General Public License v2.0 (see nJim/gpl/COPYING.txt).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of the MyChitChat XMPP/Jabber IM client (upstream GitHub `nubuntu/mychitchat`, author Anthrax) to MediaPortal 1.39 / .NET Framework 4.7.2.
 
 ## Status
